@@ -1,4 +1,5 @@
-window.TIYAN_CONFIG = {
+window.SITE_CONFIG = {
+  "name": "إسراء",
   "birth": {
     "d": 29,
     "m": 12,
@@ -9,51 +10,51 @@ window.TIYAN_CONFIG = {
   "endpoint": "https://script.google.com/macros/s/AKfycbzMLpfkc6GxxVZAjxaWsiCMbNFLHr45kRDWqD6zYNAs3y4jsAixK6_vHzNQCEf78tyXlg/exec",
   "hero": "كل سنة وانتي طيبة يا إسراء… أخوكي اللي بيحبك ومفتخر بيكي، ويا رب السنة الجديدة تكون أحلى سنة عليكي.",
   "photos": [
-      {
-        "f": "img/d/87f7c594ab20527a7530d279.bin",
-        "iv": "IC/cX1/JC0XhKH21",
-        "note": "كل سنة وانتي طيبة يا إسراء، وكل سنة ضحكتك منورة البيت."
-      },
-      {
-        "f": "img/d/5d5b2f405791155345426bc6.bin",
-        "iv": "3D2pyQy1g2IOGtZ2",
-        "note": "مهما كبرنا، هتفضلي الأخت اللي بستخبى وراها."
-      },
-      {
-        "f": "img/d/6bc17c1750674e911d9c4678.bin",
-        "iv": "QsO3osI57z+3wECe",
-        "note": "ربنا يخليكي ليا، ويبعد عنك أي زعل."
-      },
-      {
-        "f": "img/d/246e10a33fadbb150de2a7fc.bin",
-        "iv": "kkPo8ok2nwlqqC9r",
-        "note": "ضحكتك أحلى حاجة في البيت، متسيبهاش تروح."
-      },
-      {
-        "f": "img/d/53ca99618eaddd4f8405a8bc.bin",
-        "iv": "hFnJfiKyLTGqVXf5",
-        "note": "بحبك ومفتخر بيكي، وبإيديا أحميكي."
-      },
-      {
-        "f": "img/d/71840315e79f4f573c9f4952.bin",
-        "iv": "jc9W0OxOOLz12oWQ",
-        "note": "سنة جديدة، ونفس الأمان اللي بحسه لما بتكوني موجودة."
-      },
-      {
-        "f": "img/d/4570571778fd66374b19ad0a.bin",
-        "iv": "jyM12fzDC51N+V2d",
-        "note": "لو احتجتي حاجة، أخوكي موجود قبل ما تتكلمي."
-      },
-      {
-        "f": "img/d/da175cde1b50e44205a76f57.bin",
-        "iv": "uCYVlebVARVezrW7",
-        "note": "كل سنة وانتي أغلى أخت في الدنيا."
-      },
-      {
-        "f": "img/d/3de30ac5d32fb8a13e4e64a9.bin",
-        "iv": "9+6/sAlBOZHiD8iD",
-        "note": "أنا فخور بيكي أكتر من أي حاجة بعملها."
-      }
+    {
+      "f": "img/d/c2d74231959b4396881d6926.bin",
+      "iv": "VUDtjpOH3Y4QYMYM",
+      "note": "كل سنة وانتي طيبة يا إسراء، وكل سنة ضحكتك منورة البيت."
+    },
+    {
+      "f": "img/d/29d8b72b9ef773d9d8b94fed.bin",
+      "iv": "lMmCFdInD4bc9i0p",
+      "note": "مهما كبرنا، هتفضلي الأخت اللي بستخبى وراها."
+    },
+    {
+      "f": "img/d/f6a8d8957be86a0d9452f95b.bin",
+      "iv": "2Ah1Tu3F4bUWr+5O",
+      "note": "ربنا يخليكي ليا، ويبعد عنك أي زعل."
+    },
+    {
+      "f": "img/d/efddd9cabed3cb08e0dafd21.bin",
+      "iv": "QT0GX8k3RRo23dXi",
+      "note": "ضحكتك أحلى حاجة في البيت، متسيبهاش تروح."
+    },
+    {
+      "f": "img/d/15187d0f15dc6f33e84fd2f1.bin",
+      "iv": "E6zRybp76F6wbqi2",
+      "note": "بحبك ومفتخر بيكي، وبإيديا أحميكي."
+    },
+    {
+      "f": "img/d/b2e2f2728c46af87ccd0e2ca.bin",
+      "iv": "X6I3XJRVEJ+SdcDB",
+      "note": "سنة جديدة، ونفس الأمان اللي بحسه لما بتكوني موجودة."
+    },
+    {
+      "f": "img/d/22bd5a9444056c201bb5cbf8.bin",
+      "iv": "S4IDg4K31A7XMBJH",
+      "note": "لو احتجتي حاجة، أخوكي موجود قبل ما تتكلمي."
+    },
+    {
+      "f": "img/d/f4727b22d63642c61afccb7c.bin",
+      "iv": "66Sg4dQ25aNqBFHz",
+      "note": "كل سنة وانتي أغلى أخت في الدنيا."
+    },
+    {
+      "f": "img/d/6924b72fbe0ff0b80320f9f2.bin",
+      "iv": "eIz/PRMPwRr8fG3W",
+      "note": "أنا فخور بيكي أكتر من أي حاجة بعملها."
+    }
   ],
   "lines": [
     "يا رب السنة الجديدة تفتحلك أبواب كلها خير.",
